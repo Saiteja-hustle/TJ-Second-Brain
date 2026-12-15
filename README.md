@@ -14,5 +14,7 @@ Read the assignment as a page: https://100x-curriculum.vercel.app/c8/module-2/le
 | [gaps.md](gaps.md) | Every mismatch found between a prediction and what I actually did, in my own words |
 | [prompts.md](prompts.md) | Every exact prompt run, in order, from step 7 onward |
 | [checks.md](checks.md) | Part 2's 10-item test: what got picked, the rule check, the judgment check, and what they did and didn't catch |
+| [rounds.md](rounds.md) | Part 1's three prediction rounds as a table — scores and what changed in me.md between them |
+| [digest.md](digest.md) | Part 3's weekly digest test on 16 real items from one week — what it picked vs. what I actually used |
 
 This is distinct from my separate LLM Wiki second-brain project (Signalux's blog-writing retrieval system) — that's a RAG system for voice and structure; this is a judgment rubric for what's worth reading.
